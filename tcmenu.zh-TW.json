@@ -1,0 +1,16 @@
+{
+  "project": "SkipCutscene",
+  "hook": {
+    "file": "SkipCutscene/SkipCutscene.cs",
+    "after": "public SkipCutscene(IPluginLog PluginLog)\n    {",
+    "expr": "Interface"
+  },
+  "Punchline": {
+    "en": "Help you skip cutscene from Duty Roulette: Main Scenario.",
+    "zh": "跳過隨機任務「主線任務」的過場動畫。"
+  },
+  "Description": {
+    "en": "A plugin which could help you skip cutscene from Duty Roulette: Main Scenario.",
+    "zh": "協助你跳過隨機任務「主線任務」中的過場動畫。"
+  }
+}

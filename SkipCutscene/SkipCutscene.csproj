@@ -3,7 +3,7 @@
     <Name>SkipCutscene</Name>
     <Punchline>Skip Cutscene</Punchline>
     <Authors>KangasZ</Authors>
-    <Version>3.0.1.6</Version>
+    <Version>3.0.1.500</Version>
     <RootNamespace>SkipCutscene</RootNamespace>
     <Copyright>MIT</Copyright>
   </PropertyGroup>
@@ -23,7 +23,7 @@
   </PropertyGroup>
 
   <PropertyGroup>
-    <DalamudLibPath>$(MSBuildThisFileDirectory)..\..\..\TC_ok\_dalamud_api13\</DalamudLibPath>
+    <DalamudLibPath>$(MSBuildThisFileDirectory)..\..\..\ref\_dalamud_api13\</DalamudLibPath>
   </PropertyGroup>
 
   <ItemGroup>

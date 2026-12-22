@@ -16,7 +16,7 @@ public class SkipCutscene : IDalamudPlugin
     private readonly decimal _base = uint.MaxValue;
 
     public SkipCutscene(IPluginLog PluginLog)
-    {
+    { TcMenu.Init(Interface);
         if (Interface.GetPluginConfig() is not Config configuration || configuration.Version == 0)
             configuration = new Config { IsEnabled = true, Version = 1 };
 
